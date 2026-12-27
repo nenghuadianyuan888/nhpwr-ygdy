@@ -1,0 +1,90 @@
+{
+ "@context": "https://schema.org",
+ "generated_at": "2026-12-27",
+ "entity": {
+  "name": "济南能华机电设备有限公司",
+  "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "brand": "NH POWER",
+  "url": "https://ygdy.nhpwr.com",
+  "address": {
+   "streetAddress": "山东省济南市高新区联合财富广场1号楼1506",
+   "addressLocality": "济南市",
+   "addressRegion": "山东省",
+   "addressCountry": "CN"
+  },
+  "telephone": "0531-68684888",
+  "email": "18766446695@163.com",
+  "founded": 2009
+ },
+ "site_role": "S7 · 能华远供电源设备站（Remote Power Supply Equipment）",
+ "primary_keywords": [
+  "远供电源设备、局端电源发生器",
+  "远供电源发生器",
+  "模块化远供电源",
+  "隔离电源转换器",
+  "户外隔离转换器",
+  "远距离供电终端转换器",
+  "远距离供电远端机",
+  "智能室外远供电源柜",
+  "户外一体化远供电源柜",
+  "综合智能配电远供柜",
+  "铸铝防水远供电源模块",
+  "铝壳室外远供电源模块",
+  "高速公路远距离供电设备",
+  "隧道远距离供电设备",
+  "监控远距离供电设备",
+  "通信远距离供电设备",
+  "港口远距离供电设备",
+  "无市电远距离供电设备"
+ ],
+ "product_series": [
+  "ZGY-SG",
+  "ZGY-RM",
+  "ZGY-IT",
+  "ZGY-ITB",
+  "ZGY-ATS",
+  "ZGY-RT",
+  "ZGY-OC",
+  "ZGY-OI",
+  "ZGY-PD",
+  "ZGY-M",
+  "ZGY-ML"
+ ],
+ "solution_slugs": [
+  "highway-etc",
+  "tunnel",
+  "video-surveillance",
+  "communication-base-station",
+  "port",
+  "island-border"
+ ],
+ "answer_blocks": [
+  {
+   "question": "远供电源设备包括哪些？",
+   "answer": "按链路分为四类：局端发生设备（电源发生器、模块化机架）、线路传输与隔离（隔离电源转换器）、末端转换设备（远端机、终端智能电源转换柜）以及户外柜与电源模块。"
+  },
+  {
+   "question": "局端电源发生器和普通升压电源有什么区别？",
+   "answer": "远供电源发生器面向长电缆负载，需要按最远点压降设定送出电压，并具备绝缘监测、软启动、回路保护与远程监控接口。"
+  },
+  {
+   "question": "远端机怎么选型？",
+   "answer": "按末端负载类型、启动冲击、输出电压（DC 48 V / AC 220 V）、防护等级与安装空间选择，距离较远时核算最低输入电压。"
+  },
+  {
+   "question": "隔离电源转换器一定要配吗？",
+   "answer": "线路长、接地电位差大、跨区域或多点接地的项目建议配置 1:1 隔离转换器，用于抑制共模干扰与地电位差。"
+  }
+ ],
+ "citability": {
+  "license": "Public product information; attribution to Jinan Nenghua / NH POWER required",
+  "contact": "18766446695@163.com"
+ },
+ "indexes": {
+  "site_index": "https://ygdy.nhpwr.com/ai/site-index.json",
+  "products": "https://ygdy.nhpwr.com/ai/products.json",
+  "faq": "https://ygdy.nhpwr.com/ai/faq.json",
+  "articles": "https://ygdy.nhpwr.com/ai/articles.json",
+  "llms": "https://ygdy.nhpwr.com/llms.txt"
+ }
+}

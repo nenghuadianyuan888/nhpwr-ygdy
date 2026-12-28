@@ -1,0 +1,17 @@
+[backlinks] try greylinker Grey Linker
+[backlinks] greylinker {"status": "failed", "http": 200, "url": "http://www.greylinker.com/submit.php", "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise Free Seo Link Directory ~ Submit Link Search Sponsored links Listing Pricing Featured links - Recommended -", "attempts": 2, "at": "2026-12-28T16:50:14+08:00", "name": "Grey Linker"}
+[backlinks] try targetlink Target Link
+[backlinks] targetlink {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-28T16:50:16+08:00", "name": "Target Link"}
+[backlinks] try uniquelisting Unique Listing
+[backlinks] uniquelisting {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-28T16:50:18+08:00", "name": "Unique Listing"}
+[backlinks] try blackgreen Black Green Directory
+[backlinks] blackgreen {"status": "failed", "detail": "GET 失败: HTTPSConnectionPool(host='www.blackgreendirectory.com', port=443): Read timed out. (read timeout=25)", "attempts": 1, "at": "2026-12-28T16:50:44+08:00", "name": "Black Green Directory"}
+[backlinks] try directory9 Directory 9
+[backlinks] directory9 {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-28T16:50:47+08:00", "name": "Directory 9"}
+[backlinks] try ultimatedir Ultimate Dir
+[backlinks] ultimatedir {"status": "skipped", "detail": "仅见付费/特殊链接类型，未匹配免费档", "attempts": 1, "at": "2026-12-28T16:50:50+08:00", "name": "Ultimate Dir"}
+[backlinks] try prolink Pro Link Directory
+[backlinks] prolink {"status": "failed", "http": 200, "url": "https://www.prolinkdirectory.com/submit.php", "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link Also submit to linkdirectory.com: Listing Type LIFETIME featured link", "attempts": 1, "at": "2026-12-28T16:50:52+08:00", "name": "Pro Link Directory"}
+[backlinks] try trafficdirectory Traffic Directory
+[backlinks] trafficdirectory {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-28T16:50:54+08:00", "name": "Traffic Directory"}
+[backlinks] run finished: delivered=0 attempted=8 remaining=73

@@ -1,87 +1,47 @@
 {
-  "updated_at": "2026-12-27T23:48:15+08:00",
+  "updated_at": "2026-12-28T16:50:54+08:00",
   "last_run": {
-    "at": "2026-12-27T23:45:39+08:00",
+    "at": "2026-12-28T16:50:12+08:00",
     "processed": [
-      {
-        "key": "develif",
-        "status": "failed",
-        "detail": "Only the website's primary domain may be submitted."
-      },
-      {
-        "key": "morefunz",
-        "status": "failed",
-        "detail": "未识别到成功提示: Error MoreFunz web directory Submit URL Search in directory Searching Arts Business Computers Games Health Home Kids and Teens News Recreation Referen"
-      },
-      {
-        "key": "qkeen",
-        "status": "failed",
-        "detail": "提交后返回报错: Qkeen.com Free Listing Platform Blog About Us Log In Close × Free Listing Write For Us Platform Blog About Us Log In Add Your Classified Ad FREE Last u"
-      },
-      {
-        "key": "suchnase",
-        "status": "failed",
-        "detail": "未识别到成功提示: suchnase.de - Webverzeichnis und Suchmaschine: Add a Resource Home Erweiterte Suche URL eintragen Eintrag ändern Neue Einträge TopListe Auskunft Annon"
-      },
-      {
-        "key": "katalog6f",
-        "status": "failed",
-        "detail": "未识别到成功提示: www-katalog.6f.sk Na FreeHostingu Endora bÄÅ¾Ã­ desÃ­tky tisÃ­c webÅ¯. PÅidejte se jeÅ¡tÄ dnes! VytvoÅit web zdarma Na FreeHostingu Endora bÄÅ¾Ã­"
-      },
-      {
-        "key": "blogosphere",
-        "status": "failed",
-        "detail": "未识别到成功提示:"
-      },
-      {
-        "key": "gofindyou",
-        "status": "failed",
-        "detail": "未识别到成功提示: Website eintragen | Go-FindYou.de go- findyou .de Das Webverzeichnis für Deutschland Kategorien Alle Kategorien Die vollständige Übersicht mit allen U"
-      },
-      {
-        "key": "freeseolink",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "lemon",
-        "status": "failed",
-        "detail": "GET 失败: HTTPConnectionPool(host='www.lemon-directory.com', port=80): Read timed out. (read timeout=25)"
-      },
-      {
-        "key": "redlinker",
-        "status": "failed",
-        "detail": "未识别到成功提示: upstream connect error or disconnect/reset before headers. reset reason: connection termination"
-      },
-      {
-        "key": "alivelinks",
-        "status": "failed",
-        "detail": "GET 失败: HTTPConnectionPool(host='www.alivelinks.org', port=80): Read timed out. (read timeout=25)"
-      },
-      {
-        "key": "poordirectory",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "bluebook",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "sitepromotion",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
       {
         "key": "greylinker",
         "status": "failed",
         "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise Free Seo Link Directory ~ Submit Link"
       },
       {
-        "key": "caida",
-        "status": "submitted",
-        "detail": "自动填表提交成功: Caida Web Directory - Submit Site Caida Web Directory / Submit Link Listing Types: Payments are ONE TIME payments , no reccuring fees and they are for"
+        "key": "targetlink",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
+      },
+      {
+        "key": "uniquelisting",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "blackgreen",
+        "status": "failed",
+        "detail": "GET 失败: HTTPSConnectionPool(host='www.blackgreendirectory.com', port=443): Read timed out. (read timeout=25)"
+      },
+      {
+        "key": "directory9",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
+      },
+      {
+        "key": "ultimatedir",
+        "status": "skipped",
+        "detail": "仅见付费/特殊链接类型，未匹配免费档"
+      },
+      {
+        "key": "prolink",
+        "status": "failed",
+        "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link"
+      },
+      {
+        "key": "trafficdirectory",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
       }
     ]
   },
@@ -318,8 +278,8 @@
       "http": 200,
       "url": "http://www.greylinker.com/submit.php",
       "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise Free Seo Link Directory ~ Submit Link Search Sponsored links Listing Pricing Featured links - Recommended -",
-      "attempts": 1,
-      "at": "2026-12-27T23:48:09+08:00",
+      "attempts": 2,
+      "at": "2026-12-28T16:50:14+08:00",
       "name": "Grey Linker"
     },
     "caida": {
@@ -330,6 +290,57 @@
       "attempts": 1,
       "at": "2026-12-27T23:48:15+08:00",
       "name": "Caida"
+    },
+    "targetlink": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-28T16:50:16+08:00",
+      "name": "Target Link"
+    },
+    "uniquelisting": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-28T16:50:18+08:00",
+      "name": "Unique Listing"
+    },
+    "blackgreen": {
+      "status": "failed",
+      "detail": "GET 失败: HTTPSConnectionPool(host='www.blackgreendirectory.com', port=443): Read timed out. (read timeout=25)",
+      "attempts": 1,
+      "at": "2026-12-28T16:50:44+08:00",
+      "name": "Black Green Directory"
+    },
+    "directory9": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-28T16:50:47+08:00",
+      "name": "Directory 9"
+    },
+    "ultimatedir": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-28T16:50:50+08:00",
+      "name": "Ultimate Dir"
+    },
+    "prolink": {
+      "status": "failed",
+      "http": 200,
+      "url": "https://www.prolinkdirectory.com/submit.php",
+      "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link Also submit to linkdirectory.com: Listing Type LIFETIME featured link",
+      "attempts": 1,
+      "at": "2026-12-28T16:50:52+08:00",
+      "name": "Pro Link Directory"
+    },
+    "trafficdirectory": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-28T16:50:54+08:00",
+      "name": "Traffic Directory"
     }
   }
 }

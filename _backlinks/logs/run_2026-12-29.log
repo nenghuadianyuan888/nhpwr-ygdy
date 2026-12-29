@@ -1,0 +1,17 @@
+[backlinks] try blackgreen Black Green Directory
+[backlinks] blackgreen {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 2, "at": "2026-12-29T16:49:44+08:00", "name": "Black Green Directory"}
+[backlinks] try prolink Pro Link Directory
+[backlinks] prolink {"status": "failed", "http": 200, "url": "https://www.prolinkdirectory.com/submit.php", "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link Also submit to linkdirectory.com: Listing Type LIFETIME featured link", "attempts": 2, "at": "2026-12-29T16:49:46+08:00", "name": "Pro Link Directory"}
+[backlinks] try familydir Family Dir
+[backlinks] familydir {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-29T16:49:54+08:00", "name": "Family Dir"}
+[backlinks] try yellowlinker Yellow Linker
+[backlinks] yellowlinker {"status": "failed", "http": 200, "url": "http://www.yellowlinker.com/submit.php", "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise YellowLinker - Free Link Directory ~ Submit Link Search Links Listing Pricing Featured links - Recommended ", "attempts": 1, "at": "2026-12-29T16:49:57+08:00", "name": "Yellow Linker"}
+[backlinks] try redditdirectory Reddit Directory
+[backlinks] redditdirectory {"status": "failed", "detail": "GET 失败: HTTPSConnectionPool(host='www.reddit-directory.com', port=443): Read timed out. (read timeout=25)", "attempts": 1, "at": "2026-12-29T16:50:24+08:00", "name": "Reddit Directory"}
+[backlinks] try activewebdir Active Web Dir
+[backlinks] activewebdir {"status": "skipped", "detail": "仅见付费/特殊链接类型，未匹配免费档", "attempts": 1, "at": "2026-12-29T16:50:26+08:00", "name": "Active Web Dir"}
+[backlinks] try ilink iLink Directory
+[backlinks] ilink {"status": "skipped", "detail": "仅见付费/特殊链接类型，未匹配免费档", "attempts": 1, "at": "2026-12-29T16:50:28+08:00", "name": "iLink Directory"}
+[backlinks] try qualitylinks Quality Links Dir
+[backlinks] qualitylinks {"status": "skipped", "detail": "仅见付费/特殊链接类型，未匹配免费档", "attempts": 1, "at": "2026-12-29T16:50:30+08:00", "name": "Quality Links Dir"}
+[backlinks] run finished: delivered=0 attempted=8 remaining=68

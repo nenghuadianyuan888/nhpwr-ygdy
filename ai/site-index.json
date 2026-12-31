@@ -7,8 +7,8 @@
   "zh-CN",
   "en"
  ],
- "generated_at": "2026-12-31",
- "page_count": 3570,
+ "generated_at": "2027-01-01",
+ "page_count": 3580,
  "sections": [
   "products",
   "solutions",
@@ -900,6 +900,96 @@
    "title": "新闻资讯 第 58 页_能华机电",
    "description": "远供电源设备新闻资讯与技术文章第 58 页，选型方法、安装要点、标准规范与项目清单。",
    "priority": "0.85"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-10/",
+   "rel": "news/daily-20270101-10/",
+   "lang": "zh",
+   "type": "",
+   "title": "城市管廊直流远供设备厂家怎么选？资质、案例与交付核验清单_远供电源设备_能华",
+   "description": "城市管廊直流远供设备厂家怎么选：围绕6km、2.75kW、16mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-09/",
+   "rel": "news/daily-20270101-09/",
+   "lang": "zh",
+   "type": "",
+   "title": "收费站模块化远供电源怎么调试？送电前检查与调试步骤_远供电源设备_能华",
+   "description": "收费站模块化远供电源怎么调试：围绕10km、2.5kW、16mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-08/",
+   "rel": "news/daily-20270101-08/",
+   "lang": "zh",
+   "type": "",
+   "title": "景区隔离电源转换器安装要注意什么？施工与验收要点_远供电源设备_能华",
+   "description": "景区隔离电源转换器安装要注意什么：围绕9km、3.5kW、25mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-07/",
+   "rel": "news/daily-20270101-07/",
+   "lang": "zh",
+   "type": "",
+   "title": "机场远供电源设备怎么远程监控？RS485、告警与远程重启_远供电源设备_能华",
+   "description": "机场远供电源设备怎么远程监控：围绕8km、3.25kW、25mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-06/",
+   "rel": "news/daily-20270101-06/",
+   "lang": "zh",
+   "type": "",
+   "title": "港口码头远端机询价要提供哪些参数？6 项资料清单_远供电源设备_能华",
+   "description": "港口码头远端机询价要提供哪些参数：围绕7km、3.0kW、16mm²铜芯典型工况，说明项目询价清单的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-05/",
+   "rel": "news/daily-20270101-05/",
+   "lang": "zh",
+   "type": "",
+   "title": "矿区远供电源发生器多少钱一套？报价构成与配置清单_远供电源设备_能华",
+   "description": "矿区远供电源发生器多少钱一套：围绕6km、2.75kW、16mm²铜芯典型工况，说明项目询价清单的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-04/",
+   "rel": "news/daily-20270101-04/",
+   "lang": "zh",
+   "type": "",
+   "title": "视频监控局端电源发生器日常怎么维护？月度与季度巡检清单_远供电源设备_能华",
+   "description": "视频监控局端电源发生器日常怎么维护：围绕10km、2.5kW、16mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-03/",
+   "rel": "news/daily-20270101-03/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信基站远供电源模块工作原理是什么？局端到末端全链路讲清_远供电源设备_能华",
+   "description": "通信基站远供电源模块工作原理是什么：围绕9km、3.5kW、25mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-02/",
+   "rel": "news/daily-20270101-02/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信基站远供隔离电源后期怎么扩容？主干线与回路预留要点_远供电源设备_能华",
+   "description": "通信基站远供隔离电源后期怎么扩容：围绕8km、3.25kW、25mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://ygdy.nhpwr.com/news/daily-20270101-01/",
+   "rel": "news/daily-20270101-01/",
+   "lang": "zh",
+   "type": "",
+   "title": "高速公路远供电源机架常见故障有哪些？原因与排查顺序_远供电源设备_能华",
+   "description": "高速公路远供电源机架常见故障有哪些：围绕7km、3.0kW、16mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "priority": "0.6"
   },
   {
    "url": "https://ygdy.nhpwr.com/news/daily-20261231-10/",

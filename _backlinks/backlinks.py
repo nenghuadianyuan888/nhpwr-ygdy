@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""能华能华远供电源设备站（https://ygdy.nhpwr.com）免登录目录站外链发布器。
+"""能华能华直流远供电源站（https://zlyg.nhpwr.com）免登录目录站外链发布器。
 
 设计（复用脉冲电源站 maichongdy 已验证的免登录外链流程，并按用户要求尽量扩大目录站数量）：
   - 专用提交器 5 个：TerraLink / MeWebLink / ChipJourney / Zearches / DevElif。
@@ -34,32 +34,32 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 STATE_PATH = os.path.join(HERE, "logs", "backlinks_state.json")
 
-SITE_URL = "https://ygdy.nhpwr.com/"
-SITE_HOST = "ygdy.nhpwr.com"
+SITE_URL = "https://zlyg.nhpwr.com/"
+SITE_HOST = "zlyg.nhpwr.com"
 EMAIL = "18766446695@163.com"
 
-TITLE = "Nenghua Remote Power Equipment"
+TITLE = "Nenghua DC Remote Power Supply"
 DESC = (
-    "Nenghua remote power supply equipment covers head-end generators, modular racks, isolation converters, remote terminals, intelligent conversion cabinets and IP67 power modules for DC remote power."
+    "Nenghua DC remote power supply steps 380 V mains up to a 400-1500 V DC bus and delivers power 3-20 km to cameras, ETC gantries, 5G sites and tunnels, then steps down to DC 48 V or AC 220 V."
 )
 FULL = (
-    "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. develops and manufactures remote power supply equipment for DC remote power systems in Jinan, China. The range covers four groups along the power chain: head-end generators and modular racks that step mains up to a 400-1500 V DC bus; isolation power converters for line isolation and voltage adaptation; remote terminals and intelligent terminal conversion cabinets that deliver DC 48 V or AC 220 V at the load; and outdoor cabinets, dual-spec isolation converters and IP67 waterproof power modules. Equipment supports parallel expansion, N+1 redundancy and project customization. The website lists parameters and models for eleven devices, explains how to select a head-end generator, remote terminal and isolation converter, and offers bilingual technical articles, FAQ answers and an online inquiry form for equipment sizing and quotation."
+    "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. designs and manufactures DC remote power supply systems in Jinan, China. A head-end power generator steps 380 V mains up to a 400-1500 V DC bus, delivers it over cable for 3-20 km to scattered loads, and remote terminals or intelligent conversion cabinets provide DC 48 V or AC 220 V at the point of use. Eleven devices across four categories cover head-end generators, modular racks, isolation converters, remote terminals, terminal conversion cabinets and outdoor power cabinets. The website explains voltage-drop and cable sizing, compares models with full parameter tables, provides a voltage-drop calculator and selection guide, and includes application notes for highways, tunnels, 5G base stations, ports, islands and security monitoring. Engineers can read bilingual technical articles, check FAQ answers and send distance, load and terminal voltage for a configuration and quotation."
 )
 FEATURES = "\n".join([
-    "Head-end generators, modular racks, isolation converters and remote terminals",
-    "Intelligent terminal conversion cabinets, outdoor cabinets and IP67 power modules",
-    "Four equipment groups, eleven models with full parameter tables",
-    "Parallel expansion, N+1 redundancy and project customization support",
-    "Bilingual selection guides, technical articles and an online inquiry form",
+    "Head-end generators, isolation converters, remote terminals and outdoor cabinets",
+    "400-1500 V DC bus over 3-20 km with voltage-drop and cable sizing guidance",
+    "Eleven models across four categories with full parameter tables",
+    "Voltage-drop calculator, selection guide and highway, tunnel and 5G application notes",
+    "Bilingual Chinese and English technical articles with an online inquiry form",
 ])
 AUDIENCE = (
-    "System integrators, telecom and power engineers, EPC contractors and maintenance teams specifying equipment for DC remote power links."
+    "Telecom operators, highway and tunnel integrators, security monitoring contractors and power engineers designing supplies for scattered or unmanned sites."
 )
 USE_CASE = (
-    "An engineer identifies each link of the power chain, compares head-end generators, isolation converters, remote terminals and modules by voltage, power and protection rating, then sends load data for an equipment configuration and quote."
+    "An engineer enters the farthest distance, total load, terminal voltage and installation environment, checks voltage drop and cable size, compares head-end and terminal models, reads application notes and sends an inquiry for a configuration and quote."
 )
 DIFFERENTIATOR = (
-    "The site covers the complete remote power equipment chain, with published parameters for eleven devices, selection guidance per link, and bilingual technical articles from the manufacturer's engineering team."
+    "The site is dedicated to DC remote power supply, with voltage-drop based sizing, published parameter tables for eleven devices, a cable sizing calculator and bilingual application notes from the manufacturer."
 )
 LANGUAGES = ["English", "Chinese (Simplified)"]
 
@@ -439,6 +439,7 @@ TARGETS = [
     {"key": "d_avivadirectory_com", "name": "avivadirectory.com", "target": "https://avivadirectory.com/submit.php", "kind": "generic"},
     {"key": "d_bloghints_com", "name": "bloghints.com", "target": "https://bloghints.com/", "kind": "generic"},
     {"key": "d_futureaitoolbox_com", "name": "futureaitoolbox.com", "target": "https://futureaitoolbox.com/new-tool-form/", "kind": "generic"},
+    {"key": "d_joeant_com", "name": "joeant.com", "target": "http://joeant.com/DIR/add_URL/25000", "kind": "generic"},
     {"key": "d_promoteindex_com", "name": "promoteindex.com", "target": "https://promoteindex.com/skills/submit", "kind": "generic"},
     {"key": "d_thecompanyindex_com", "name": "thecompanyindex.com", "target": "https://thecompanyindex.com/add", "kind": "generic"},
     {"key": "d_thedevtoolsindex_com", "name": "thedevtoolsindex.com", "target": "https://thedevtoolsindex.com/submit/", "kind": "generic"},
@@ -794,6 +795,7 @@ LONG_DESC = FULL
 
 URL_RE = re.compile(r"(^|_|\[)(url|website|site|site_url|siteurl|website_url|websiteurl|web|link|links|linkurl|homepage)(_|\]|$)", re.I)
 TITLE_RE = re.compile(r"(^|_|\[)(title|sitename|site_title|site_name|name|name_of_site|company|business|firm|naam|titel|nom)(_|\]|$)", re.I)
+TITLE_HINT_RE = re.compile(r"(site|website|web|business|company|tool|brand)?\s*(name|title)|name of|your name|sitename", re.I)
 DESC_RE = re.compile(r"(desc|description|omschrijving|about|message|beschreibung|opis|tagline|summary|details)", re.I)
 EMAIL_RE = re.compile(r"(email|e-mail|mail)", re.I)
 CAPTCHA_RE = re.compile(r"cf-turnstile|g-recaptcha|h-captcha|recaptcha/api|are you human|not a robot|Just a moment\.\.\.|Enable JavaScript and cookies|__cf_chl|cf-chl-|challenge-form", re.I)
@@ -970,10 +972,22 @@ def try_generic(entry, timeout=25):
             val = EMAIL
         elif e.name == "textarea" or DESC_RE.search(nm):
             val = SHORT_DESC if len(SHORT_DESC) < 200 else LONG_DESC
-        elif TITLE_RE.search(nm) or TITLE_RE.search(e.get("id") or ""):
+        elif TITLE_RE.search(nm) or TITLE_RE.search(e.get("id") or "") or TITLE_HINT_RE.search(e.get("placeholder") or ""):
             val = TITLE
         if val is not None:
             data[nm] = val
+    # 兜底：仍无标题值时，取第一个未赋值的普通文本框当标题（排除电话/邮编/地址等明显非标题字段）
+    if not any(v == TITLE for v in data.values()):
+        for e in best.find_all(["input", "textarea"]):
+            nm = e.get("name")
+            typ = (e.get("type") or "text").lower()
+            if not nm or nm in data or e.name == "textarea" or typ not in ("text", "search", ""):
+                continue
+            tag = " ".join([nm, e.get("id") or "", e.get("placeholder") or ""])
+            if re.search(r"phone|tel|fax|zip|postal|city|street|address|country|state|code|number|pass|price|budget|date|time|year|captcha|answer", tag, re.I):
+                continue
+            data[nm] = TITLE
+            break
     for sel in cat_selects:
         v = select_choice(sel)
         if v is not None:

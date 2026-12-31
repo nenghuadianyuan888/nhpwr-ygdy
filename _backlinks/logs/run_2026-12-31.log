@@ -1,0 +1,17 @@
+[backlinks] try bh_reliancedir_com reliancedir.com
+[backlinks] bh_reliancedir_com {"status": "failed", "http": 403, "detail": "GET HTTP 403 / 空响应", "attempts": 1, "at": "2026-12-31T16:34:40+08:00", "name": "reliancedir.com"}
+[backlinks] try bh_linkforce_info linkforce.info
+[backlinks] bh_linkforce_info {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:44+08:00", "name": "linkforce.info"}
+[backlinks] try bh_seooptimizationdirectory_com seooptimizationdirectory.com
+[backlinks] bh_seooptimizationdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:46+08:00", "name": "seooptimizationdirectory.com"}
+[backlinks] try bh_rakcha_com rakcha.com
+[backlinks] bh_rakcha_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:48+08:00", "name": "rakcha.com"}
+[backlinks] try bh_worldsiteindex_com worldsiteindex.com
+[backlinks] bh_worldsiteindex_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:50+08:00", "name": "worldsiteindex.com"}
+[backlinks] try bh_pr3plus_com pr3plus.com
+[backlinks] bh_pr3plus_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T16:34:55+08:00", "name": "pr3plus.com"}
+[backlinks] try bh_thefreewebsitedirectory_co_uk thefreewebsitedirectory.co.uk
+[backlinks] bh_thefreewebsitedirectory_co_uk {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:35:01+08:00", "name": "thefreewebsitedirectory.co.uk"}
+[backlinks] try bh_linkcentre_com linkcentre.com
+[backlinks] bh_linkcentre_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T16:35:02+08:00", "name": "linkcentre.com"}
+[backlinks] run finished: delivered=0 attempted=8 remaining=55

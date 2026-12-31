@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-30T16:38:31+08:00",
+  "updated_at": "2026-12-31T16:35:02+08:00",
   "last_run": {
-    "at": "2026-12-30T16:37:46+08:00",
+    "at": "2026-12-31T16:34:40+08:00",
     "processed": [
       {
-        "key": "yellowlinker",
+        "key": "bh_reliancedir_com",
         "status": "failed",
-        "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise YellowLinker - Free Link Directory ~ "
+        "detail": "GET HTTP 403 / 空响应"
       },
       {
-        "key": "redditdirectory",
-        "status": "failed",
-        "detail": "GET 失败: HTTPSConnectionPool(host='www.reddit-directory.com', port=443): Read timed out. (read timeout=25)"
-      },
-      {
-        "key": "elitedir",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "ayroo",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "acedir",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "primelinks",
-        "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
-      },
-      {
-        "key": "apexdir",
-        "status": "skipped",
-        "detail": "仅见付费/特殊链接类型，未匹配免费档"
-      },
-      {
-        "key": "bh_a2place_com",
+        "key": "bh_linkforce_info",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_seooptimizationdirectory_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_rakcha_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_worldsiteindex_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_pr3plus_com",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
+      },
+      {
+        "key": "bh_thefreewebsitedirectory_co_uk",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_linkcentre_com",
+        "status": "skipped",
+        "detail": "未能映射标题字段"
       }
     ]
   },
@@ -427,6 +427,63 @@
       "attempts": 1,
       "at": "2026-12-30T16:38:31+08:00",
       "name": "a2place.com"
+    },
+    "bh_reliancedir_com": {
+      "status": "failed",
+      "http": 403,
+      "detail": "GET HTTP 403 / 空响应",
+      "attempts": 1,
+      "at": "2026-12-31T16:34:40+08:00",
+      "name": "reliancedir.com"
+    },
+    "bh_linkforce_info": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-31T16:34:44+08:00",
+      "name": "linkforce.info"
+    },
+    "bh_seooptimizationdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-31T16:34:46+08:00",
+      "name": "seooptimizationdirectory.com"
+    },
+    "bh_rakcha_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-31T16:34:48+08:00",
+      "name": "rakcha.com"
+    },
+    "bh_worldsiteindex_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-31T16:34:50+08:00",
+      "name": "worldsiteindex.com"
+    },
+    "bh_pr3plus_com": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-31T16:34:55+08:00",
+      "name": "pr3plus.com"
+    },
+    "bh_thefreewebsitedirectory_co_uk": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-31T16:35:01+08:00",
+      "name": "thefreewebsitedirectory.co.uk"
+    },
+    "bh_linkcentre_com": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2026-12-31T16:35:02+08:00",
+      "name": "linkcentre.com"
     }
   }
 }

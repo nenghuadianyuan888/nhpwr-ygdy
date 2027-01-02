@@ -1,22 +1,12 @@
 {
-  "updated_at": "2027-01-01T16:53:55+08:00",
+  "updated_at": "2027-01-02T16:28:21+08:00",
   "last_run": {
-    "at": "2027-01-01T16:53:34+08:00",
+    "at": "2027-01-02T16:28:16+08:00",
     "processed": [
-      {
-        "key": "d_futureaitoolbox_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: AI Submit Tool - Future AI Toolbox Skip to content Future AI Toolbox Home About us AI Articles AI Guides AI Money-Earning Tactics AI News & Updates AI"
-      },
       {
         "key": "d_joeant_com",
         "status": "failed",
         "detail": "未识别到成功提示: Bot detected. Submission rejected."
-      },
-      {
-        "key": "d_thedevtoolsindex_com",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Your Product — Developer Tools by Language TheDevToolsIndex Categories Pricing Blog Submit Product Categories Pricing Blog Submit Product Submi"
       }
     ]
   },
@@ -3204,8 +3194,8 @@
       "http": 200,
       "url": "https://www.joeant.com/DIR/analyze.php",
       "detail": "未识别到成功提示: Bot detected. Submission rejected.",
-      "attempts": 1,
-      "at": "2027-01-01T16:53:44+08:00",
+      "attempts": 2,
+      "at": "2027-01-02T16:28:21+08:00",
       "name": "joeant.com"
     }
   }

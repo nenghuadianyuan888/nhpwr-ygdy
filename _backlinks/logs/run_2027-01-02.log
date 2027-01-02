@@ -1,0 +1,3 @@
+[backlinks] try d_joeant_com joeant.com
+[backlinks] d_joeant_com {"status": "failed", "http": 200, "url": "https://www.joeant.com/DIR/analyze.php", "detail": "未识别到成功提示: Bot detected. Submission rejected.", "attempts": 2, "at": "2027-01-02T16:28:21+08:00", "name": "joeant.com"}
+[backlinks] run finished: delivered=0 attempted=1 remaining=90

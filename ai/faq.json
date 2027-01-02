@@ -1,0 +1,42 @@
+{
+ "site": "Remote Power Supply Equipment",
+ "generated_at": "2027-01-02",
+ "faq": {
+  "zh": [
+   {
+    "q": "远供电源设备包括哪些？",
+    "a": "按链路分为四类：局端发生设备（电源发生器、模块化机架）、线路传输与隔离（隔离电源转换器）、末端转换设备（远端机、终端智能电源转换柜）以及户外柜与电源模块。"
+   },
+   {
+    "q": "局端电源发生器和普通升压电源有什么区别？",
+    "a": "远供电源发生器面向长电缆负载，需要按最远点压降设定送出电压，并具备绝缘监测、软启动、回路保护与远程监控接口。"
+   },
+   {
+    "q": "远端机怎么选型？",
+    "a": "按末端负载类型、启动冲击、输出电压（DC 48 V / AC 220 V）、防护等级与安装空间选择，距离较远时核算最低输入电压。"
+   },
+   {
+    "q": "隔离电源转换器一定要配吗？",
+    "a": "线路长、接地电位差大、跨区域或多点接地的项目建议配置 1:1 隔离转换器，用于抑制共模干扰与地电位差。"
+   }
+  ],
+  "en": [
+   {
+    "q": "What equipment makes up a remote power supply system?",
+    "a": "Four groups: head-end generation (generator, modular rack), line transmission and isolation (isolation converter), terminal conversion (remote terminal, intelligent conversion cabinet), and outdoor cabinets and power modules."
+   },
+   {
+    "q": "How is a head-end generator different from a step-up power supply?",
+    "a": "A remote power generator is designed for long cable loads: output voltage is set for farthest-point voltage drop, with insulation monitoring, soft start, circuit protection and remote monitoring."
+   },
+   {
+    "q": "How do I select a remote terminal?",
+    "a": "By load type, inrush current, output voltage (DC 48 V / AC 220 V), IP rating and mounting space. Check the minimum input voltage at the farthest point."
+   },
+   {
+    "q": "Do I need an isolation converter?",
+    "a": "For long feeders, large earth potential differences, cross-area circuits or multiple earthing points, a 1:1 isolation converter is recommended to suppress common-mode interference and earth potential rise."
+   }
+  ]
+ }
+}
